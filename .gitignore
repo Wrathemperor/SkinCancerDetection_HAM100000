@@ -1,0 +1,43 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+1/
+5/
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large Model Weights (>100MB limit for GitHub)
+models/*.keras
+models/*.h5
+models/*.pth
+models/checkpoints/
+
+# Dataset & raw data images (Keep directory structure if needed, ignore contents)
+data/HAM10000/train/
+data/HAM10000/validation/
+data/HAM10000/test/
+data/HAM10000/HAM10000_images_part_1/
+data/HAM10000/HAM10000_images_part_2/
+data/HAM10000/*.csv
+Dataset/*.csv
+
+# Uploads & Temporary files
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Backup / stray copy files
+* copy.py

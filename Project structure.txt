@@ -1,0 +1,41 @@
+skin_cancer_detection/
+├── data/
+│   ├── HAM10000/
+│   │   ├── train/
+│   │   │   ├── mel/
+│   │   │   ├── nv/
+│   │   │   ├── bkl/
+│   │   │   ├── bcc/
+│   │   │   ├── akiec/
+│   │   │   ├── vasc/
+│   │   │   └── df/
+│   │   ├── validation/
+│   │   │   ├── mel/
+│   │   │   ├── nv/
+│   │   │   ├── bkl/
+│   │   │   ├── bcc/
+│   │   │   ├── akiec/
+│   │   │   ├── vasc/
+│   │   │   └── df/
+│   │   └── test/
+│   │       ├── mel/
+│   │       ├── nv/
+│   │       ├── bkl/
+│   │       ├── bcc/
+│   │       ├── akiec/
+│   │       ├── vasc/
+│   │       └── df/
+├── models/
+├── results/
+├── notebooks/
+├── src/
+│   ├── __init__.py
+│   ├── data_preprocessing.py
+│   ├── model_architecture.py
+│   ├── train_model.py
+│   ├── evaluate_model.py
+│   ├── visualization.py
+│   └── gradcam.py
+├── main.py
+├── requirements.txt
+└── config.py
